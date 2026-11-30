@@ -99,7 +99,14 @@ export function HoloCard({ theme, season, stats }: { theme: DriverTheme; season:
         onPointerLeave={release}
       >
         <div ref={cardRef} className="holo-card" style={{ '--hue': '0deg' } as CSSProperties}>
-          <img src={theme.assets.portrait} alt={`${name}, коллекционная карточка`} className="holo-img" draggable={false} />
+          <img
+            src={theme.assets.portrait}
+            alt={`${name}, коллекционная карточка`}
+            className="holo-img"
+            draggable={false}
+            decoding="async"
+            loading="lazy"
+          />
           <div className="holo-foil" aria-hidden="true" />
           <div className="holo-glare" aria-hidden="true" />
           <span className="holo-num disp" aria-hidden="true">

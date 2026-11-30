@@ -34,7 +34,7 @@
   --display: var(--font-condensed), 'Arial Narrow', Impact, sans-serif;
   --top: calc(env(safe-area-inset-top, 0px) + 20px);
   --bottom: env(safe-area-inset-bottom, 0px);
-  --quote-img: url(/themes/verstappen/quote.jpeg);
+  --quote-img: url(/themes/verstappen/quote.webp);
 
   --background: var(--navy);
   --foreground: var(--navy);
@@ -160,11 +160,11 @@ html[data-theme='russell'],
 }
 html[data-theme='antonelli'],
 .bb-app[data-theme='antonelli'] {
-  --quote-img: url(/themes/antonelli/quote.jpeg);
+  --quote-img: url(/themes/antonelli/quote.webp);
 }
 html[data-theme='russell'],
 .bb-app[data-theme='russell'] {
-  --quote-img: url(/themes/russell/quote.jpeg);
+  --quote-img: url(/themes/russell/quote.webp);
 }
 html[data-theme='leclerc'],
 .bb-app[data-theme='leclerc'],
@@ -176,11 +176,11 @@ html[data-theme='hamilton'],
 }
 html[data-theme='leclerc'],
 .bb-app[data-theme='leclerc'] {
-  --quote-img: url(/themes/leclerc/quote.jpeg);
+  --quote-img: url(/themes/leclerc/quote.webp);
 }
 html[data-theme='hamilton'],
 .bb-app[data-theme='hamilton'] {
-  --quote-img: url(/themes/hamilton/quote.jpeg);
+  --quote-img: url(/themes/hamilton/quote.webp);
 }
 html[data-theme='norris'],
 .bb-app[data-theme='norris'],
@@ -192,15 +192,15 @@ html[data-theme='piastri'],
 }
 html[data-theme='norris'],
 .bb-app[data-theme='norris'] {
-  --quote-img: url(/themes/norris/quote.jpeg);
+  --quote-img: url(/themes/norris/quote.webp);
 }
 html[data-theme='piastri'],
 .bb-app[data-theme='piastri'] {
-  --quote-img: url(/themes/piastri/quote.jpeg);
+  --quote-img: url(/themes/piastri/quote.webp);
 }
 html[data-theme='verstappen'],
 .bb-app[data-theme='verstappen'] {
-  --quote-img: url(/themes/verstappen/quote.jpeg);
+  --quote-img: url(/themes/verstappen/quote.webp);
 }
 .bb-app.is-booting {
   background: #ece6d8;
@@ -3113,7 +3113,7 @@ html[data-theme='verstappen'],
 .lastrace {
   background:
     linear-gradient(to top, var(--navy) 14%, color-mix(in srgb, var(--navy) 30%, transparent)),
-    url(/img/sunset-start.jpg) center 42% / cover;
+    url(/img/sunset-start.webp) center 42% / cover;
   color: var(--white);
   border-radius: 22px;
   padding: 18px;

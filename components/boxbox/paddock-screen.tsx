@@ -50,7 +50,7 @@ export function PaddockScreen({
 
   return (
     <div className="scroll">
-      <Hero image="/img/pitstop.jpg" pos="45%" eyebrow="Настройки и данные" title="Паддок" sub="Календарь, синхронизация и приложение" />
+      <Hero image="/img/pitstop.webp" pos="45%" eyebrow="Настройки и данные" title="Паддок" sub="Календарь, синхронизация и приложение" />
 
       <div className="trio">
         <div>

@@ -1,4 +1,5 @@
 import type { CSSProperties, ReactNode } from 'react'
+import { webSrc } from '@/lib/media'
 
 export { SoftCrop as Crop } from './soft-image'
 
@@ -31,10 +32,11 @@ export function Hero({
   sub?: ReactNode
   compact?: boolean
 }) {
+  const bg = webSrc(image)
   return (
     <header
       className={`hbn${compact ? ' compact' : ''}`}
-      style={{ '--bg': `url("${image}")`, '--pos': pos } as CSSProperties}
+      style={{ '--bg': `url("${bg}")`, '--pos': pos } as CSSProperties}
     >
       <span className="eyebrow">{eyebrow}</span>
       <h1 className="disp page-title">{title}</h1>

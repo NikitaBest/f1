@@ -59,7 +59,7 @@ export function NewsScreen() {
   return (
     <div className="scroll news">
       <Hero
-        image="/img/lights.jpg"
+        image="/img/lights.webp"
         pos="40%"
         eyebrow="Autosport · F1"
         title="Новости"

@@ -18,3 +18,12 @@ terminals
 **/*.log
 .turbo
 .vercel
+
+# Исходники фото остаются в репо; в образ кладём только веб-версии
+public/img/**/*.png
+public/img/**/*.jpg
+public/img/**/*.jpeg
+public/themes/**/*.jpg
+public/themes/**/*.jpeg
+public/pilots/**/*.jpg
+public/pilots/**/*.jpeg

@@ -20,6 +20,23 @@ const nextConfig = {
       source: '/manifest.webmanifest',
       headers: [{ key: 'Content-Type', value: 'application/manifest+json' }],
     },
+    // Статика фото: долгий кэш в браузере (имена файлов стабильные / content-addressed webp)
+    {
+      source: '/img/:path*',
+      headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }],
+    },
+    {
+      source: '/themes/:path*',
+      headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }],
+    },
+    {
+      source: '/pilots/:path*',
+      headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }],
+    },
+    {
+      source: '/teams/:path*',
+      headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }],
+    },
   ],
 }
 

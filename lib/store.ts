@@ -45,7 +45,7 @@ function seed(): RaceEvent[] {
       place: 'Las Vegas, USA',
       format: 'std',
       start: '2026-11-20',
-      image: '/img/Неоновый Гран-при Лас-Вегаса.png',
+      image: '/img/Неоновый Гран-при Лас-Вегаса.webp',
       times: {
         fp1: { time: '03:30' },
         fp2: { time: '07:00' },
@@ -60,7 +60,7 @@ function seed(): RaceEvent[] {
       place: 'Lusail, Qatar',
       format: 'std',
       start: '2026-11-27',
-      image: '/img/Победный момент на Гран-при Катара.png',
+      image: '/img/Победный момент на Гран-при Катара.webp',
       times: {
         fp1: { time: '16:30' },
         fp2: { time: '20:00' },
@@ -75,7 +75,7 @@ function seed(): RaceEvent[] {
       place: 'Yas Marina, UAE',
       format: 'std',
       start: '2026-12-04',
-      image: '/img/Триумф на Гран-при Абу-Даби.png',
+      image: '/img/Триумф на Гран-при Абу-Даби.webp',
       times: {
         fp1: { time: '12:30' },
         fp2: { time: '16:00' },

@@ -22,7 +22,7 @@ export function SeasonScreen({ live }: { live: F1LiveState }) {
 
   return (
     <div className="scroll">
-      <Hero image="/img/podium.jpg" pos="35%" eyebrow={`Сезон ${live.season}`} title="Чемпионат" sub="Официальные данные F1" />
+      <Hero image="/img/podium.webp" pos="35%" eyebrow={`Сезон ${live.season}`} title="Чемпионат" sub="Официальные данные F1" />
 
       <div className="topbar" style={{ marginBottom: 14 }}>
         <div className="seg" role="group" aria-label="Раздел сезона" style={{ flex: 1 }}>

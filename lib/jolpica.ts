@@ -64,9 +64,9 @@ export type LastRaceResults = {
 }
 
 const CIRCUIT_IMAGES: Record<string, string> = {
-  vegas: '/img/Неоновый Гран-при Лас-Вегаса.png',
-  losail: '/img/Победный момент на Гран-при Катара.png',
-  yas_marina: '/img/Триумф на Гран-при Абу-Даби.png',
+  vegas: '/img/Неоновый Гран-при Лас-Вегаса.webp',
+  losail: '/img/Победный момент на Гран-при Катара.webp',
+  yas_marina: '/img/Триумф на Гран-при Абу-Даби.webp',
 }
 
 const GP_RU: Record<string, string> = {

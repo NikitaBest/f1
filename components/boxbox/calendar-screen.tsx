@@ -89,7 +89,7 @@ export function CalendarScreen({
   return (
     <div className="scroll">
       <Hero
-        image="/img/night-city.jpg"
+        image="/img/night-city.webp"
         pos="50%"
         eyebrow={`Сезон ${season}`}
         title="Календарь"

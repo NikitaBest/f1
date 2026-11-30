@@ -1,4 +1,14 @@
-const CACHE = 'boxbox-v9'
+const CACHE = 'boxbox-v10'
+
+function isStaticMedia(pathname) {
+  return (
+    pathname.startsWith('/img/') ||
+    pathname.startsWith('/themes/') ||
+    pathname.startsWith('/pilots/') ||
+    pathname.startsWith('/teams/') ||
+    pathname.startsWith('/icons/')
+  )
+}
 
 self.addEventListener('install', (event) => {
   event.waitUntil(self.skipWaiting())
@@ -29,11 +39,11 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url)
   if (url.origin !== self.location.origin) return
 
-  // Всегда сначала сеть — PWA подхватывает новый деплой без ручной очистки
+  // Навигация / иконки / фото: сеть → кэш; офлайн — из кэша
   event.respondWith(
     fetch(request)
       .then((res) => {
-        if (res.ok && (request.mode === 'navigate' || url.pathname.startsWith('/icons/'))) {
+        if (res.ok && (request.mode === 'navigate' || isStaticMedia(url.pathname))) {
           const copy = res.clone()
           caches.open(CACHE).then((cache) => cache.put(request.mode === 'navigate' ? '/' : request, copy))
         }

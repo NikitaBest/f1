@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useState, type CSSProperties, type ImgHTMLAttributes } from 'react'
+import { webSrc } from '@/lib/media'
 import type { ThemeCrop } from '@/lib/themes'
 
 function useImageReady(src: string) {
@@ -38,7 +39,9 @@ export function SoftImage({
   className?: string
   style?: CSSProperties
 } & Omit<ImgHTMLAttributes<HTMLImageElement>, 'src' | 'alt' | 'className' | 'style'>) {
-  const ready = useImageReady(src)
+  const optimized = webSrc(src)
+  const ready = useImageReady(optimized)
+  const usePicture = optimized !== src
 
   return (
     <span className={`soft-img${ready ? ' is-ready' : ' is-wait'}${className ? ` ${className}` : ''}`} style={style}>
@@ -48,14 +51,30 @@ export function SoftImage({
           <span className="soft-img-spin" />
         </span>
       ) : null}
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src={src}
-        alt={alt}
-        className={`soft-img-el${ready ? ' is-on' : ''}`}
-        decoding="async"
-        {...rest}
-      />
+      {usePicture ? (
+        <picture>
+          <source srcSet={optimized} type="image/webp" />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={src}
+            alt={alt}
+            className={`soft-img-el${ready ? ' is-on' : ''}`}
+            decoding="async"
+            loading={rest.loading ?? 'lazy'}
+            {...rest}
+          />
+        </picture>
+      ) : (
+        /* eslint-disable-next-line @next/next/no-img-element */
+        <img
+          src={optimized}
+          alt={alt}
+          className={`soft-img-el${ready ? ' is-on' : ''}`}
+          decoding="async"
+          loading={rest.loading ?? 'lazy'}
+          {...rest}
+        />
+      )}
     </span>
   )
 }
@@ -69,9 +88,10 @@ export function SoftCrop({
   label?: string
   className?: string
 }) {
-  const ready = useImageReady(spec.img)
+  const img = webSrc(spec.img)
+  const ready = useImageReady(img)
   const style = {
-    '--img': `url("${spec.img}")`,
+    '--img': `url("${img}")`,
     '--iw': spec.iw,
     '--ih': spec.ih,
     '--cx': spec.cx,

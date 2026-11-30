@@ -39,8 +39,13 @@ const norm = (s: string) =>
 const byFamily = new Map<string, string>()
 const byCode = new Map<string, string>()
 
+function pilotWebPath(file: string) {
+  const web = file.replace(/\.(jpe?g|png)$/i, '.webp')
+  return `/pilots/${encodeURIComponent(web)}`
+}
+
 for (const p of PILOTS) {
-  const src = `/pilots/${encodeURIComponent(p.file)}`
+  const src = pilotWebPath(p.file)
   byFamily.set(norm(p.family), src)
   byCode.set(p.code.toUpperCase(), src)
 }
@@ -67,7 +72,7 @@ export function pilotPhotoUrl(driver: {
       for (const p of PILOTS) {
         const stem = norm(p.file.replace(/\.jpe?g$/i, ''))
         if (full.includes(stem) || stem.includes(full)) {
-          return `/pilots/${encodeURIComponent(p.file)}`
+          return pilotWebPath(p.file)
         }
       }
     }

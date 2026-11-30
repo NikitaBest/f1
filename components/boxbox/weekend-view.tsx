@@ -13,7 +13,7 @@ import './weekend-sheets.css'
 import { addDays, hhmm, mon, pad, parseISODate, shortName, weekday, type RaceEvent } from '@/lib/f1'
 
 const PHOTO_KEY = (id: string) => `boxbox:wk-img:${id}`
-const FALLBACKS = ['/img/night-city.jpg', '/img/sunset-start.jpg', '/img/lights.jpg', '/img/flag.jpg']
+const FALLBACKS = ['/img/night-city.webp', '/img/sunset-start.webp', '/img/lights.webp', '/img/flag.webp']
 
 export function eventImage(event: RaceEvent) {
   if (event.image) return event.image
