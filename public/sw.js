@@ -1,4 +1,4 @@
-const CACHE = 'boxbox-v11'
+const CACHE = 'boxbox-v12'
 
 function isStaticMedia(pathname) {
   return (
@@ -38,6 +38,10 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(request.url)
   if (url.origin !== self.location.origin) return
+
+  // Не перехватываем JS/CSS бандлы и API — иначе на медленном origin SW
+  // добавляет задержку на каждый запрос и может «повесить» старт.
+  if (url.pathname.startsWith('/_next/') || url.pathname.startsWith('/api/')) return
 
   // Навигация / иконки / фото: сеть → кэш; офлайн — из кэша
   event.respondWith(
