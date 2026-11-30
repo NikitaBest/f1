@@ -1,5 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Самодостаточный билд для Docker / своего сервера (не только Vercel)
+  output: 'standalone',
   typescript: {
     ignoreBuildErrors: true,
   },

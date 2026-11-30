@@ -1,0 +1,16 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: boxbox:latest
+    container_name: boxbox
+    ports:
+      - "${PORT:-3000}:3000"
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      HOSTNAME: 0.0.0.0
+    restart: unless-stopped
+    # Исходящий HTTPS нужен: OpenF1, Jolpica, F1 livetiming, новости, шрифты (на build)
+    # За reverse-proxy (Caddy/Nginx) пробрось HTTPS на этот порт.
