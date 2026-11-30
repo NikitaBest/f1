@@ -3,8 +3,8 @@ import type { MetadataRoute } from 'next'
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: '/',
-    name: 'BOX·BOX — календарь Формулы 1',
-    short_name: 'BOX·BOX',
+    name: 'Box Box',
+    short_name: 'Box Box',
     description:
       'Личный календарь Формулы 1: этапы и сессии в стиле Oracle Red Bull Racing.',
     start_url: '/',

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none" role="img" aria-label="BOX BOX">
+  <rect width="512" height="512" fill="#0A1033"/>
+  <!-- racing stripes -->
+  <rect x="36" y="48" width="52" height="416" fill="#E10600"/>
+  <rect x="104" y="48" width="22" height="416" fill="#F4F0E6"/>
+  <!-- BB -->
+  <text
+    x="300"
+    y="336"
+    text-anchor="middle"
+    font-family="Arial Black, Helvetica Neue, Arial, sans-serif"
+    font-size="260"
+    font-weight="900"
+    letter-spacing="-12"
+    fill="#F4F0E6"
+  >BB</text>
+</svg>

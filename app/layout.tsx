@@ -18,27 +18,27 @@ const tech = JetBrains_Mono({
 const poster = Anton({ subsets: ['latin'], weight: '400', variable: '--font-poster' })
 
 export const metadata: Metadata = {
-  title: 'BOX·BOX — личный календарь Формулы 1',
+  title: 'Box Box',
   description:
     'Создавай свой календарь Формулы 1: этапы, даты, места и спринт-уикенды в стиле Oracle Red Bull Racing.',
-  applicationName: 'BOX·BOX',
+  applicationName: 'Box Box',
   generator: 'v0.app',
   manifest: '/manifest.webmanifest',
   appleWebApp: {
     capable: true,
-    title: 'BOX·BOX',
+    title: 'Box Box',
     statusBarStyle: 'black-translucent',
   },
   formatDetection: { telephone: false },
   icons: {
     icon: [
+      { url: '/icons/icon.svg', type: 'image/svg+xml' },
+      { url: '/icons/icon-32.png', sizes: '32x32', type: 'image/png' },
       { url: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
       { url: '/icons/icon-512.png', sizes: '512x512', type: 'image/png' },
-      { url: '/icon-light-32x32.png', media: '(prefers-color-scheme: light)' },
-      { url: '/icon-dark-32x32.png', media: '(prefers-color-scheme: dark)' },
-      { url: '/icon.svg', type: 'image/svg+xml' },
     ],
     apple: [{ url: '/icons/apple-touch-icon.png', sizes: '180x180' }],
+    shortcut: ['/icons/icon-192.png'],
   },
   other: {
     'mobile-web-app-capable': 'yes',

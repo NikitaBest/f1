@@ -1,4 +1,4 @@
-const CACHE = 'boxbox-v10'
+const CACHE = 'boxbox-v11'
 
 function isStaticMedia(pathname) {
   return (
